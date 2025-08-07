@@ -1,3 +1,4 @@
+console.log("bienvenidos a mi orimer propgrama") 
 let numero1 = 23
 let numero2 = 42
 let resultado = numero1 + numero2
